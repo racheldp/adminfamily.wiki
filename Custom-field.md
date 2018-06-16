@@ -1,7 +1,7 @@
-Welcome to the adminfamily wiki!
+# Welcome to the adminfamily wiki!
 
-- [ ] todo
-- [ ] todo
+- [ ] **todo**
+- [ ] _todo_
 - [ ] todo
 
 - wer `qwerty`
